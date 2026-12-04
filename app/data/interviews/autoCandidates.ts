@@ -24,7 +24,7 @@ export const autoInterviewCandidates: readonly InterviewSummary[] = [
     "externalUrl": "https://www.youtube.com/watch?v=lxcrfuLC5gQ",
     "thumbnailUrl": "https://i.ytimg.com/vi/lxcrfuLC5gQ/hqdefault.jpg",
     "duration": "Video · 39:11",
-    "description": "シリーズ25の第9話には、#グロリア・エステファン、#クリス・ヘムズワース、#デイヴィッド・テナント、#マイケル・シーン、そして#ジョナス・ブラザーズが登場し、ラテン音楽界のアイコン、映画『マイティ・ソー』や『ドクター・フー』のスターたち、ウェールズ出身の演技派俳優、そしてポップ・ロックの音楽パフォーマンスが融合した一夜をお届けします。  初回放送日：2019年5月31日 #GrahamNortonShow #GrahamNorton #TheGNShow こちらをフォローしてください：Facebook：https://www.facebook.",
+    "description": "シリーズ25の第9話では、#グロリア・エステファン、#クリス・ヘムズワース、#デイヴィッド・テナント、#マイケル・シーン、そして#ジョナス・ブラザーズが登場し、ラテン音楽界のアイコン、映画『マイティ・ソー』や『ドクター・フー』のスターたち、ウェールズ出身の演技派俳優、そしてポップ・ロックの音楽パフォーマンスが融合した一夜をお届けします。  初回放送日：2019年5月31日 #GrahamNortonShow #GrahamNorton #TheGNShow こちらをフォローしてください：Facebook：https://www.facebook.",
     "tagGroups": {
       "actors": [
         "Michael Sheen"

@@ -7,6 +7,36 @@ import type { InterviewSummary } from "./types";
  */
 export const autoInterviewCandidates: readonly InterviewSummary[] = [
   {
+    "slug": "david-tennant-martin-freeman-argue-over-the-office-nativity-scotland-vs--sy0467qn47",
+    "isPublished": false,
+    "reviewStatus": "pending",
+    "contentStatus": "review-needed",
+    "transcriptSource": "unavailable",
+    "discoveredAt": "2026-12-07",
+    "contentBasis": "YouTubeの動画説明欄に基づく自動概要です。発言原文は未取得です。",
+    "title": "デイヴィッド・テナントとマーティン・フリーマンが、『ザ・オフィス』や『ナティヴィティ』、そしてスコットランド対イングランドの話題をめぐって議論を交わす",
+    "titleEn": "David Tennant & Martin Freeman Argue Over The Office, Nativity & Scotland vs England",
+    "year": "2026",
+    "publishedDate": "2026-12-07",
+    "source": "LADbible Entertainment",
+    "mediaType": "video",
+    "videoId": "sY0467QN47c",
+    "externalUrl": "https://www.youtube.com/watch?v=sY0467QN47c",
+    "thumbnailUrl": "https://i.ytimg.com/vi/sY0467QN47c/hqdefault.jpg",
+    "duration": "Video · 9:59",
+    "description": "「国民的宝物を怒らせてしまったね」😂 英国の演技界のレジェンド、デイヴィッド・テナントとマーティン・フリーマンが『Agree to Disagree』で激突。最高のテレビロマンスから史上最高のクリスマス映画まで、あらゆるテーマについて議論を交わす。  『ドクター・フー』や『シャーロック』のスターたちは、英国版『ザ・オフィス』のティムとドーンが、ジムとパムよりも良いカップルかどうかを議論し、スコットランド人がイングランド人よりも楽しいかどうかを論じ合い、さらに、説得力のある偽の笑いの技術を極めようと試みる。",
+    "tagGroups": {
+      "actors": [],
+      "genres": [
+        "Doctor Who",
+        "Broadchurch"
+      ],
+      "sources": [
+        "LADbible Entertainment"
+      ]
+    }
+  },
+  {
     "slug": "the-one-where-david-tennant-didn-t-understand-emojis-s25-e9-the-graham-n-lxcrfulc5g",
     "isPublished": false,
     "reviewStatus": "pending",

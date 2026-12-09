@@ -196,6 +196,28 @@ export const manualUpcomingWorks: UpcomingWork[] = [
     "lastCheckedAt": "2026-08-20"
   },
   {
+    "key": "youtube-bjwxud",
+    "kind": "announcement",
+    "mediaType": "other",
+    "title": "David Tennant&#39;s Hilarious False Teeth Had Everyone Talking on Only Murders in the Building | BAFTA",
+    "overview": "スティーブ・マーティンとマーティン・ショートが、ロンドンでの『オンリー・マーダーズ・イン・ザ・ビルディング』の撮影について語る。二人は、その時間をどれほど楽しんだかを語っている……",
+    "publishedDate": "2026-12-09",
+    "status": "unknown",
+    "source": "YouTube · BAFTA",
+    "sourceUrl": "https://www.youtube.com/watch?v=64wDZepCVsQ",
+    "confirmed": false,
+    "lastCheckedAt": "2026-12-09",
+    "sources": [
+      {
+        "name": "YouTube · BAFTA",
+        "url": "https://www.youtube.com/watch?v=64wDZepCVsQ",
+        "publishedDate": "2026-12-09"
+      }
+    ],
+    "reviewReason": "作品名を特定できる公式情報がまだ確認できていないため。",
+    "updatedAt": "2026-12-09"
+  },
+  {
     "key": "youtube-w1ufru",
     "kind": "announcement",
     "mediaType": "other",

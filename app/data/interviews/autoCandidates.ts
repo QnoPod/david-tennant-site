@@ -7,6 +7,33 @@ import type { InterviewSummary } from "./types";
  */
 export const autoInterviewCandidates: readonly InterviewSummary[] = [
   {
+    "slug": "david-tennant-s-hilarious-false-teeth-had-everyone-talking-on-only-murde-64wdzepcvs",
+    "isPublished": false,
+    "reviewStatus": "pending",
+    "contentStatus": "review-needed",
+    "transcriptSource": "unavailable",
+    "discoveredAt": "2026-12-09",
+    "contentBasis": "YouTubeの動画説明欄に基づく自動概要です。発言原文は未取得です。",
+    "title": "『オンリー・マーダーズ・イン・ザ・ビルディング』で、デイヴィッド・テナントの爆笑必至の入れ歯が話題をさらった | BAFTA",
+    "titleEn": "David Tennant's Hilarious False Teeth Had Everyone Talking on Only Murders in the Building | BAFTA",
+    "year": "2026",
+    "publishedDate": "2026-12-09",
+    "source": "BAFTA",
+    "mediaType": "video",
+    "videoId": "64wDZepCVsQ",
+    "externalUrl": "https://www.youtube.com/watch?v=64wDZepCVsQ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/64wDZepCVsQ/hqdefault.jpg",
+    "duration": "Video · 5:51",
+    "description": "スティーブ・マーティンとマーティン・ショートが、ロンドンでの『オンリー・マーダーズ・イン・ザ・ビルディング』の撮影について語る。二人はロンドンでの滞在をどれほど楽しんだかを語り、デイヴィッド・テナントからニコラ・コフランに至るまで共演者たちを称賛し、米国と英国での撮影の違いについても掘り下げて語っている。  この映像に登場する人物が表明した見解や意見は、あくまでその人物個人のものであり、BAFTAの見解や意見とみなされるべきではありません。",
+    "tagGroups": {
+      "actors": [],
+      "genres": [],
+      "sources": [
+        "BAFTA"
+      ]
+    }
+  },
+  {
     "slug": "david-tennant-martin-freeman-argue-over-the-office-nativity-scotland-vs--sy0467qn47",
     "isPublished": false,
     "reviewStatus": "pending",

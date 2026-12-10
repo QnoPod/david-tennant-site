@@ -206,7 +206,6 @@ export const manualUpcomingWorks: UpcomingWork[] = [
     "source": "YouTube · BAFTA",
     "sourceUrl": "https://www.youtube.com/watch?v=64wDZepCVsQ",
     "confirmed": false,
-    "lastCheckedAt": "2026-12-09",
     "sources": [
       {
         "name": "YouTube · BAFTA",
@@ -215,7 +214,8 @@ export const manualUpcomingWorks: UpcomingWork[] = [
       }
     ],
     "reviewReason": "作品名を特定できる公式情報がまだ確認できていないため。",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-09",
+    "lastCheckedAt": "2026-12-09"
   },
   {
     "key": "youtube-w1ufru",

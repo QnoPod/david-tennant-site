@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T17:33:32.750Z",
+  "updatedAt": "2026-12-14T23:28:01.284Z",
   "mode": "full",
   "summary": {
-    "total": 679,
-    "ok": 611,
+    "total": 681,
+    "ok": 607,
     "broken": 2,
-    "warning": 66,
+    "warning": 72,
     "unchecked": 0
   },
   "items": [
@@ -2373,17 +2373,17 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3233
+          "line": 3260
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3295
+          "line": 3322
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "573fdb0c010d",
@@ -2392,13 +2392,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3436
+          "line": 3463
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5809f80649f0",
@@ -2407,21 +2407,21 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 835
+          "line": 862
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 979
+          "line": 1006
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3380
+          "line": 3407
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4e41da3354c3",
@@ -2430,13 +2430,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3119
+          "line": 3146
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "de3192ab2652",
@@ -2445,65 +2445,65 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 404
+          "line": 431
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 433
+          "line": 460
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 462
+          "line": 489
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 491
+          "line": 518
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 520
+          "line": 547
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 549
+          "line": 576
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 605
+          "line": 632
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 663
+          "line": 690
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 773
+          "line": 800
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2701
+          "line": 2728
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3407
+          "line": 3434
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3463
+          "line": 3490
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3494
+          "line": 3521
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3633
+          "line": 3660
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "1faeac13bbaa",
@@ -2512,13 +2512,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3264
+          "line": 3291
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "37e91129e568",
@@ -2527,49 +2527,49 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 404
+          "line": 431
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 433
+          "line": 460
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 462
+          "line": 489
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 491
+          "line": 518
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 520
+          "line": 547
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 549
+          "line": 576
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 605
+          "line": 632
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 663
+          "line": 690
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 773
+          "line": 800
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2701
+          "line": 2728
         }
       ],
       "status": "ok",
       "httpStatus": 206,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "8f7c42a23b78",
@@ -2674,65 +2674,65 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1037
+          "line": 1064
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1095
+          "line": 1122
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1420
+          "line": 1447
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1478
+          "line": 1505
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1507
+          "line": 1534
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1935
+          "line": 1962
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1964
+          "line": 1991
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2227
+          "line": 2254
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2258
+          "line": 2285
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2378
+          "line": 2405
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2496
+          "line": 2523
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2527
+          "line": 2554
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2556
+          "line": 2583
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2976
+          "line": 3003
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7603f2d91a3f",
@@ -2741,19 +2741,15 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1673
+          "line": 1700
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1993
+          "line": 2020
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2318
-        },
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2645
+          "line": 2345
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
@@ -2761,43 +2757,43 @@
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2732
+          "line": 2699
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2761
+          "line": 2759
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2790
+          "line": 2788
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2821
+          "line": 2817
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2852
+          "line": 2848
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2883
+          "line": 2879
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2914
+          "line": 2910
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3005
+          "line": 2941
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3146
+          "line": 3032
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3436
+          "line": 3173
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
@@ -2805,17 +2801,21 @@
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3494
+          "line": 3490
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3633
+          "line": 3521
+        },
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 3660
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5201a59bf6e7",
@@ -2824,21 +2824,21 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1095
+          "line": 1122
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1478
+          "line": 1505
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2258
+          "line": 2285
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f8066513f227",
@@ -2847,65 +2847,65 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1153
+          "line": 1180
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1391
+          "line": 1418
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1812
+          "line": 1839
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1993
+          "line": 2020
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2022
+          "line": 2049
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2318
+          "line": 2345
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2556
+          "line": 2583
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2585
+          "line": 2612
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2645
+          "line": 2672
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2732
+          "line": 2759
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2761
+          "line": 2788
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2852
+          "line": 2879
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3005
+          "line": 3032
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3146
+          "line": 3173
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3a621d6a7ee9",
@@ -2914,55 +2914,51 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1420
+          "line": 1447
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1507
+          "line": 1534
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1673
+          "line": 1700
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1935
+          "line": 1962
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1964
+          "line": 1991
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2378
+          "line": 2405
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2527
+          "line": 2554
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2672
+          "line": 2699
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2790
+          "line": 2817
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2821
+          "line": 2848
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2883
+          "line": 2910
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2914
-        },
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3436
+          "line": 2941
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
@@ -2970,17 +2966,21 @@
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3494
+          "line": 3490
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3633
+          "line": 3521
+        },
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 3660
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5a3676cb4b84",
@@ -3068,10 +3068,10 @@
           "line": 265
         }
       ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-07-27T08:58:45.066Z"
+      "status": "warning",
+      "httpStatus": null,
+      "message": "自動確認できませんでした：fetch failed",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "33568f8bc6d9",
@@ -3083,10 +3083,10 @@
           "line": 26
         }
       ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-08-24T06:23:30.005Z"
+      "status": "warning",
+      "httpStatus": null,
+      "message": "自動確認できませんでした：fetch failed",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "77df3bc1152b",
@@ -3098,10 +3098,10 @@
           "line": 11
         }
       ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-08-24T06:23:30.005Z"
+      "status": "warning",
+      "httpStatus": null,
+      "message": "自動確認できませんでした：fetch failed",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "808b0c035766",
@@ -3113,10 +3113,10 @@
           "line": 41
         }
       ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-08-24T06:23:30.005Z"
+      "status": "warning",
+      "httpStatus": null,
+      "message": "自動確認できませんでした：fetch failed",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c78d2f5ca61e",
@@ -3128,10 +3128,10 @@
           "line": 56
         }
       ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-08-24T06:23:30.005Z"
+      "status": "warning",
+      "httpStatus": null,
+      "message": "自動確認できませんでした：fetch failed",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5da0bf731d46",
@@ -3151,10 +3151,10 @@
           "line": 42
         }
       ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-08-24T06:23:30.005Z"
+      "status": "warning",
+      "httpStatus": null,
+      "message": "自動確認できませんでした：fetch failed",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "dcb71cc92713",
@@ -3259,17 +3259,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 429
+          "line": 451
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 434
+          "line": 456
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "40778695e0c8",
@@ -3600,13 +3600,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 173
+          "line": 200
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f3e678bbb9e0",
@@ -3630,13 +3630,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3575
+          "line": 3602
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "0cd3f67df6a3",
@@ -3645,13 +3645,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1841
+          "line": 1868
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c363e6418451",
@@ -3660,13 +3660,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1300
+          "line": 1327
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ba0d8711b70f",
@@ -3675,13 +3675,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2316
+          "line": 2343
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "febe78b6ff44",
@@ -3690,13 +3690,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 632
+          "line": 659
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "594574f43188",
@@ -3705,13 +3705,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2345
+          "line": 2372
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "899297172e13",
@@ -3750,13 +3750,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2583
+          "line": 2610
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3886f452e536",
@@ -3765,13 +3765,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1331
+          "line": 1358
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "befaec09a2f7",
@@ -3780,13 +3780,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3492
+          "line": 3519
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b7cd31a05a8a",
@@ -3795,13 +3795,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2165
+          "line": 2192
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "42759def18c9",
@@ -3840,13 +3840,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1242
+          "line": 1269
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "9d45b70a4dac",
@@ -3855,13 +3855,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2974
+          "line": 3001
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "0b97940d4335",
@@ -3870,13 +3870,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2136
+          "line": 2163
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ddf2c7f876b5",
@@ -3885,13 +3885,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3262
+          "line": 3289
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4f3abc09d753",
@@ -3900,13 +3900,28 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 344
+          "line": 371
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "708c45088558",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/64wDZepCVsQ/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 25
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b71f3a0c5252",
@@ -3915,13 +3930,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 547
+          "line": 574
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ddf8deaa570b",
@@ -3930,13 +3945,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 802
+          "line": 829
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "430d83d9ab70",
@@ -3945,13 +3960,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3631
+          "line": 3658
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f9771754c775",
@@ -3960,13 +3975,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3231
+          "line": 3258
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d409928eaf79",
@@ -3990,13 +4005,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2494
+          "line": 2521
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "8c446b461226",
@@ -4005,13 +4020,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 518
+          "line": 545
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "df5db1d408b8",
@@ -4020,13 +4035,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 489
+          "line": 516
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c8e1e41f9904",
@@ -4050,13 +4065,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2643
+          "line": 2670
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f0f3f3eeaeb5",
@@ -4065,13 +4080,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 86
+          "line": 113
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d1894a898c98",
@@ -4080,13 +4095,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1151
+          "line": 1178
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7450b511b82d",
@@ -4095,13 +4110,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 862
+          "line": 889
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "098eb428dc41",
@@ -4125,13 +4140,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2730
+          "line": 2757
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e930ce1a4334",
@@ -4140,13 +4155,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2912
+          "line": 2939
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6914ee4134eb",
@@ -4155,13 +4170,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3461
+          "line": 3488
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "bc898d57d956",
@@ -4185,13 +4200,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2051
+          "line": 2078
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b761b19f4fe0",
@@ -4200,13 +4215,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3602
+          "line": 3629
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ac99fafa0620",
@@ -4215,13 +4230,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 892
+          "line": 919
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6c48c55ec834",
@@ -4230,13 +4245,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1269
+          "line": 1296
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b4b4bd81eaa9",
@@ -4245,13 +4260,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 202
+          "line": 229
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "bf52f51c334c",
@@ -4290,13 +4305,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 402
+          "line": 429
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4b9c2ae464b1",
@@ -4305,13 +4320,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3144
+          "line": 3171
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "23e813c25505",
@@ -4320,13 +4335,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 948
+          "line": 975
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f73af7aa3284",
@@ -4335,13 +4350,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1035
+          "line": 1062
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "acc4623b4187",
@@ -4365,13 +4380,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2670
+          "line": 2697
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "54306c2bb800",
@@ -4380,13 +4395,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2850
+          "line": 2877
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4210156e87e8",
@@ -4395,13 +4410,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 977
+          "line": 1004
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "24d52c21b3b9",
@@ -4410,13 +4425,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 290
+          "line": 317
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6e31a26a8f47",
@@ -4440,13 +4455,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 317
+          "line": 344
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d5add2950f34",
@@ -4500,13 +4515,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2434
+          "line": 2461
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c29749acf24e",
@@ -4515,13 +4530,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1962
+          "line": 1989
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f35766b580da",
@@ -4530,13 +4545,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3405
+          "line": 3432
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "bb49877c232a",
@@ -4545,13 +4560,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 661
+          "line": 688
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6f3411819da7",
@@ -4560,13 +4575,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 771
+          "line": 798
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "8b94fd57a284",
@@ -4575,13 +4590,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2881
+          "line": 2908
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6b68f4cd6c2e",
@@ -4590,13 +4605,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2699
+          "line": 2726
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "feed31a6ed01",
@@ -4605,13 +4620,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2285
+          "line": 2312
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3a7deb902a64",
@@ -4620,13 +4635,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 460
+          "line": 487
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "1bf670d1bbfe",
@@ -4650,13 +4665,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 232
+          "line": 259
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "658df5c77cfc",
@@ -4665,13 +4680,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2463
+          "line": 2490
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "079feeec6a8a",
@@ -4680,13 +4695,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 921
+          "line": 948
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "47b9681fac80",
@@ -4695,13 +4710,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3175
+          "line": 3202
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "0093e5ab3655",
@@ -4710,13 +4725,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1810
+          "line": 1837
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e8ae20ec52ac",
@@ -4725,13 +4740,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2107
+          "line": 2134
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ffe0992590cf",
@@ -4740,13 +4755,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3434
+          "line": 3461
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d01e1107a534",
@@ -4755,13 +4770,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3378
+          "line": 3405
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4bf683b259ce",
@@ -4770,13 +4785,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2256
+          "line": 2283
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e3754569a34a",
@@ -4800,13 +4815,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1505
+          "line": 1532
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "37adc3643b61",
@@ -4815,13 +4830,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1211
+          "line": 1238
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "602559c6929d",
@@ -4845,13 +4860,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2194
+          "line": 2221
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "89441667b1ee",
@@ -4860,13 +4875,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3030
+          "line": 3057
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "754a02e354cd",
@@ -4875,13 +4890,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 55
+          "line": 82
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "709d66ffa734",
@@ -4905,13 +4920,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1182
+          "line": 1209
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c2f8c67f8b4d",
@@ -4935,13 +4950,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3057
+          "line": 3084
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "a00825f84d8b",
@@ -4950,13 +4965,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1064
+          "line": 1091
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5d89de2590d3",
@@ -4965,13 +4980,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2554
+          "line": 2581
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "71052a99c375",
@@ -4980,13 +4995,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3293
+          "line": 3320
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "cc43bf6ff364",
@@ -4995,13 +5010,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1476
+          "line": 1503
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "a31145485aa2",
@@ -5025,13 +5040,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2525
+          "line": 2552
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b0ed01554d6c",
@@ -5040,13 +5055,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1727
+          "line": 1754
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6f193a00db89",
@@ -5055,13 +5070,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3117
+          "line": 3144
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "edea1946ba6d",
@@ -5070,13 +5085,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 261
+          "line": 288
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4d5c5b9858f2",
@@ -5085,13 +5100,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1933
+          "line": 1960
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "1ad188d9bb1a",
@@ -5100,13 +5115,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1447
+          "line": 1474
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5f791a38b88a",
@@ -5115,13 +5130,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1991
+          "line": 2018
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c1aa51ce5e7f",
@@ -5130,13 +5145,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1534
+          "line": 1561
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "010a54318d33",
@@ -5145,13 +5160,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1008
+          "line": 1035
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e8d5b101d76a",
@@ -5190,13 +5205,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1902
+          "line": 1929
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d90cbd9ce3b5",
@@ -5205,13 +5220,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 833
+          "line": 860
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "63537e064521",
@@ -5220,13 +5235,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3521
+          "line": 3548
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "52ec99fcebbd",
@@ -5235,13 +5250,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2788
+          "line": 2815
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c03e6adc7ab8",
@@ -5250,13 +5265,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2225
+          "line": 2252
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d2da6cb81461",
@@ -5280,13 +5295,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2405
+          "line": 2432
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "fbdf8ecc9508",
@@ -5340,13 +5355,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1671
+          "line": 1698
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5b7c7258d964",
@@ -5370,13 +5385,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 576
+          "line": 603
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "2af2f08bf00d",
@@ -5385,13 +5400,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1362
+          "line": 1389
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "122820074237",
@@ -5400,13 +5415,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 25
+          "line": 52
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "aa9d04ae3679",
@@ -5415,13 +5430,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 371
+          "line": 398
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "262ad93bcb07",
@@ -5430,13 +5445,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1873
+          "line": 1900
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "32bb759c77bc",
@@ -5445,13 +5460,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1093
+          "line": 1120
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7267ba7402a3",
@@ -5460,13 +5475,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1122
+          "line": 1149
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b68c522c66cc",
@@ -5475,13 +5490,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1783
+          "line": 1810
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "0af929d18324",
@@ -5490,13 +5505,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 431
+          "line": 458
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "0b3fd36f3e03",
@@ -5539,13 +5554,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3003
+          "line": 3030
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b4053b72fdc8",
@@ -5569,258 +5584,18 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 690
+          "line": 717
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4c8ee78dd95a",
       "kind": "link",
       "target": "https://i.ytimg.com/vi/v3CBmqc_vIY/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1590
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "a4fe3d700c17",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/vf27cYV73Mk/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 144
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "e1d8ed9a6fb1",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/VyS9RYir_Jw/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2819
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "46ca4f83a9cf",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/W7h0-__rPdo/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1389
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "72e10a639417",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/W9BC_4UdNIw/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3548
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "dc9204c6b273",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/wdsG2-VUs0c/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2759
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "b68c072a77c3",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/wFA5-iI7Elg/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3351
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "82b2cdbc7bd1",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/WPtkiKJkKck/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1754
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "99aafbe1f71c",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/wrfmAl_RVjQ/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2943
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "561e33edab6d",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/WuLDHHP4v68/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1418
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "fe54857d054f",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/x_tLWvBbV0c/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3204
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "bf688e10945d",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/xEVMXh0iSPI/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1698
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "1bce9384abb3",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/XgvUQ2KHpPU/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 115
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "fa2eebdfaf99",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/XK3HmXn-dLc/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 603
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "4a155810bb73",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/xVHM88Nw4j8/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2376
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "e0f706f3ed48",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/YI7xB0yDx8c/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2020
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "63176390740e",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/ySJIMgV2Xew/hqdefault.jpg",
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
@@ -5830,12 +5605,237 @@
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
-      "id": "076795b9d1ba",
+      "id": "a4fe3d700c17",
       "kind": "link",
-      "target": "https://i.ytimg.com/vi/yUr8QyTCph8/hqdefault.jpg",
+      "target": "https://i.ytimg.com/vi/vf27cYV73Mk/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 171
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "e1d8ed9a6fb1",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/VyS9RYir_Jw/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 2846
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "46ca4f83a9cf",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/W7h0-__rPdo/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 1416
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "72e10a639417",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/W9BC_4UdNIw/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 3575
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "dc9204c6b273",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/wdsG2-VUs0c/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 2786
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "b68c072a77c3",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/wFA5-iI7Elg/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 3378
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "82b2cdbc7bd1",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/WPtkiKJkKck/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 1781
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "99aafbe1f71c",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/wrfmAl_RVjQ/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 2970
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "561e33edab6d",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/WuLDHHP4v68/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 1445
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "fe54857d054f",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/x_tLWvBbV0c/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 3231
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "bf688e10945d",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/xEVMXh0iSPI/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 1725
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "1bce9384abb3",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/XgvUQ2KHpPU/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 142
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "fa2eebdfaf99",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/XK3HmXn-dLc/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 630
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "4a155810bb73",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/xVHM88Nw4j8/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 2403
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "e0f706f3ed48",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/YI7xB0yDx8c/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 2047
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "63176390740e",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/ySJIMgV2Xew/hqdefault.jpg",
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
@@ -5845,7 +5845,22 @@
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "076795b9d1ba",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/yUr8QyTCph8/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 1671
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b52588bc2bbf",
@@ -5854,48 +5869,18 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2078
+          "line": 2105
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6ed4bcda1666",
       "kind": "link",
       "target": "https://i.ytimg.com/vi/zlQ2jTc1Nec/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 717
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "4bd18dcb4bf1",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/zpb-L9T_lRw/hqdefault.jpg",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2614
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "f2b7f2892cc5",
-      "kind": "link",
-      "target": "https://i.ytimg.com/vi/zyRlcZzhSfM/hqdefault.jpg",
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
@@ -5905,7 +5890,37 @@
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "4bd18dcb4bf1",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/zpb-L9T_lRw/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 2641
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "f2b7f2892cc5",
+      "kind": "link",
+      "target": "https://i.ytimg.com/vi/zyRlcZzhSfM/hqdefault.jpg",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 771
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f0895432e127",
@@ -5959,21 +5974,21 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1563
+          "line": 1590
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3086
+          "line": 3113
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3322
+          "line": 3349
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f5755870b5d0",
@@ -6028,13 +6043,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3085
+          "line": 3112
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "79c566d59997",
@@ -6043,13 +6058,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1562
+          "line": 1589
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "9ba7cbf8d393",
@@ -6058,13 +6073,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3321
+          "line": 3348
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5b67f708e6f3",
@@ -6091,10 +6106,10 @@
           "line": 599
         }
       ],
-      "status": "warning",
-      "httpStatus": 503,
-      "message": "https://officiallondontheatre.com/news/qa-david-tennant-388201/ はHTTP 503を返しました。",
-      "checkedAt": "2026-09-07T10:44:24.206Z"
+      "status": "ok",
+      "httpStatus": 206,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3394c0e71861",
@@ -6133,17 +6148,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 274
+          "line": 296
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 279
+          "line": 301
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4cba24be62c3",
@@ -6197,13 +6212,13 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 439
+          "line": 461
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f88b3b059b46",
@@ -6212,17 +6227,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 340
+          "line": 362
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 345
+          "line": 367
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e7df4bf0fbe7",
@@ -6231,17 +6246,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 363
+          "line": 385
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 368
+          "line": 390
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "fe3a55694e10",
@@ -6265,21 +6280,21 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1619
+          "line": 1646
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1756
+          "line": 1783
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2138
+          "line": 2165
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "77bd080954a9",
@@ -6288,13 +6303,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1756
+          "line": 1783
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "391fd1873496",
@@ -6333,29 +6348,29 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 578
+          "line": 605
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 923
+          "line": 950
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3059
+          "line": 3086
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3206
+          "line": 3233
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3353
+          "line": 3380
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "fa532238203a",
@@ -6379,17 +6394,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 318
+          "line": 340
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 323
+          "line": 345
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6b0d91c6215d",
@@ -6963,17 +6978,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 253
+          "line": 275
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 258
+          "line": 280
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "269d4b11f5da",
@@ -7016,41 +7031,41 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 57
+          "line": 84
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 263
+          "line": 290
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 894
+          "line": 921
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 950
+          "line": 977
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1700
+          "line": 1727
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2196
+          "line": 2223
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2436
+          "line": 2463
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3032
+          "line": 3059
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "eacbfeb9be18",
@@ -7146,13 +7161,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 923
+          "line": 950
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "62da5803b85d",
@@ -7180,13 +7195,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 578
+          "line": 605
         }
       ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "status": "warning",
+      "httpStatus": 429,
+      "message": "アクセス制限により自動確認できません。ブラウザで確認してください。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "42a97b34fea0",
@@ -7270,17 +7285,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 458
+          "line": 480
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 463
+          "line": 485
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "9439224d072b",
@@ -8518,17 +8533,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 408
+          "line": 430
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 413
+          "line": 435
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f05cc958d3c3",
@@ -8567,13 +8582,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2109
+          "line": 2136
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "a593cb3c838e",
@@ -8582,17 +8597,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 296
+          "line": 318
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 301
+          "line": 323
         }
       ],
       "status": "warning",
       "httpStatus": 401,
       "message": "アクセス制限により自動確認できません。ブラウザで確認してください。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "69af362cbeef",
@@ -8601,13 +8616,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 172
+          "line": 199
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "9d356c658d1c",
@@ -8635,13 +8650,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3574
+          "line": 3601
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f1f80b972e3d",
@@ -8650,13 +8665,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1840
+          "line": 1867
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c0aec7953b9c",
@@ -8665,13 +8680,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1299
+          "line": 1326
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d6a891faf5b7",
@@ -8680,13 +8695,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2315
+          "line": 2342
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4f88284e5e3c",
@@ -8695,13 +8710,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 631
+          "line": 658
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6fa0d3e5e708",
@@ -8710,13 +8725,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2344
+          "line": 2371
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "bb1527fe62a5",
@@ -8763,13 +8778,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2582
+          "line": 2609
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "17dfe7551baf",
@@ -8778,13 +8793,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1330
+          "line": 1357
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3e6c8d01462e",
@@ -8793,13 +8808,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3491
+          "line": 3518
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "be810ab9b8c3",
@@ -8808,13 +8823,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2164
+          "line": 2191
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "61af309dc2b8",
@@ -8861,13 +8876,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1241
+          "line": 1268
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "65db2172b64f",
@@ -8876,13 +8891,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2973
+          "line": 3000
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "577cf1c93188",
@@ -8891,13 +8906,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2135
+          "line": 2162
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "8f5766acd401",
@@ -8906,13 +8921,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3261
+          "line": 3288
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "12e51fd90698",
@@ -8921,7 +8936,30 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 343
+          "line": 370
+        },
+        {
+          "file": "app/data/upcomingWorks.ts",
+          "line": 229
+        },
+        {
+          "file": "app/data/upcomingWorks.ts",
+          "line": 234
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "88300b80720e",
+      "kind": "video",
+      "target": "https://www.youtube.com/watch?v=64wDZepCVsQ",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 24
         },
         {
           "file": "app/data/upcomingWorks.ts",
@@ -8935,7 +8973,7 @@
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "965ad7959cae",
@@ -8944,13 +8982,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 546
+          "line": 573
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "19bf3dd2248b",
@@ -8959,13 +8997,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 801
+          "line": 828
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ba8b0aa44661",
@@ -8974,13 +9012,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3630
+          "line": 3657
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7a78ef0ea15c",
@@ -8989,13 +9027,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3230
+          "line": 3257
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4a796635ed2e",
@@ -9023,13 +9061,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2493
+          "line": 2520
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d6908b69043d",
@@ -9038,13 +9076,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 517
+          "line": 544
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ae029b6c4a39",
@@ -9053,13 +9091,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 488
+          "line": 515
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "2bb360d506dc",
@@ -9087,13 +9125,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2642
+          "line": 2669
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "75bda7e4596e",
@@ -9102,13 +9140,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 85
+          "line": 112
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "eea008344813",
@@ -9117,13 +9155,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1150
+          "line": 1177
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7b80fdd5e412",
@@ -9132,13 +9170,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 861
+          "line": 888
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "771c44a59e72",
@@ -9166,13 +9204,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2729
+          "line": 2756
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "88197b18a73c",
@@ -9181,13 +9219,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2911
+          "line": 2938
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "14f61dc9edac",
@@ -9196,13 +9234,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3460
+          "line": 3487
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "455a196e1453",
@@ -9230,13 +9268,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2050
+          "line": 2077
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6643bca6d9c8",
@@ -9245,13 +9283,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3601
+          "line": 3628
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b384b18eef67",
@@ -9260,13 +9298,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 891
+          "line": 918
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "2da4b2256543",
@@ -9275,13 +9313,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1268
+          "line": 1295
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7d545b805bee",
@@ -9290,13 +9328,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 201
+          "line": 228
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "8cab5fd91ee2",
@@ -9343,13 +9381,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 401
+          "line": 428
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7c81c189d019",
@@ -9358,13 +9396,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3143
+          "line": 3170
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e58aabe2ede5",
@@ -9373,13 +9411,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 947
+          "line": 974
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "da6922f82bd6",
@@ -9388,13 +9426,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1034
+          "line": 1061
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "9690a55d4c8e",
@@ -9422,13 +9460,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2669
+          "line": 2696
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "10cd8f577faf",
@@ -9437,13 +9475,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2849
+          "line": 2876
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f712caee8b7f",
@@ -9452,13 +9490,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 976
+          "line": 1003
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7049f526908b",
@@ -9467,21 +9505,21 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 289
+          "line": 316
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 229
+          "line": 251
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 234
+          "line": 256
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ee3c8e620385",
@@ -9509,21 +9547,21 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 316
+          "line": 343
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 385
+          "line": 407
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 390
+          "line": 412
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "65310f43a7c3",
@@ -9589,13 +9627,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2433
+          "line": 2460
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "11c9a970d61d",
@@ -9604,13 +9642,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1961
+          "line": 1988
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "37dbbf83a694",
@@ -9638,13 +9676,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3404
+          "line": 3431
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "58858b0739e5",
@@ -9653,13 +9691,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 660
+          "line": 687
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b844d2d67fc3",
@@ -9668,13 +9706,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 770
+          "line": 797
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4e4c94220c66",
@@ -9683,13 +9721,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2880
+          "line": 2907
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6cb309037e2b",
@@ -9698,13 +9736,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2698
+          "line": 2725
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "a3749816eb1a",
@@ -9713,13 +9751,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2284
+          "line": 2311
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "79502e1ec921",
@@ -9728,13 +9766,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 459
+          "line": 486
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "69b40211c813",
@@ -9762,13 +9800,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 231
+          "line": 258
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7c3b22b158ef",
@@ -9777,13 +9815,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2462
+          "line": 2489
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "db22cdbc0a67",
@@ -9792,13 +9830,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 920
+          "line": 947
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "48164aaf0cc5",
@@ -9807,13 +9845,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3174
+          "line": 3201
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "4b8e0fe0ca2e",
@@ -9822,13 +9860,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1809
+          "line": 1836
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c85d39b8221c",
@@ -9837,13 +9875,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2106
+          "line": 2133
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "39011de3b083",
@@ -9852,13 +9890,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3433
+          "line": 3460
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3379f6071215",
@@ -9867,13 +9905,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3377
+          "line": 3404
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "419859d22451",
@@ -9897,13 +9935,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2255
+          "line": 2282
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3cd0a649428d",
@@ -9931,13 +9969,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1504
+          "line": 1531
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "759a480d490f",
@@ -9946,13 +9984,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1210
+          "line": 1237
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e3b2a95d6558",
@@ -9980,13 +10018,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2193
+          "line": 2220
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "00c6d1f29542",
@@ -9995,13 +10033,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3029
+          "line": 3056
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5e846c0af580",
@@ -10010,13 +10048,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 54
+          "line": 81
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "73a4cbb4df73",
@@ -10044,13 +10082,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1181
+          "line": 1208
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "70491ea48f81",
@@ -10078,13 +10116,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3056
+          "line": 3083
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7c36251a8332",
@@ -10093,13 +10131,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1063
+          "line": 1090
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "bdb193028389",
@@ -10108,13 +10146,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2553
+          "line": 2580
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "38ace063c31c",
@@ -10138,13 +10176,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3292
+          "line": 3319
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "197cc841767d",
@@ -10153,13 +10191,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1475
+          "line": 1502
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "7e30dc8d2fc5",
@@ -10187,13 +10225,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2524
+          "line": 2551
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "324328caec4f",
@@ -10202,13 +10240,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1726
+          "line": 1753
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "576b2504078f",
@@ -10217,13 +10255,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3116
+          "line": 3143
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "228db1698732",
@@ -10232,13 +10270,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 260
+          "line": 287
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "2a0b53308f2b",
@@ -10247,13 +10285,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1932
+          "line": 1959
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3d3765cbf237",
@@ -10262,13 +10300,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1446
+          "line": 1473
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "beb42788910b",
@@ -10277,13 +10315,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1990
+          "line": 2017
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "fa305ee713f5",
@@ -10292,13 +10330,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1533
+          "line": 1560
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "fa76b9bd9d91",
@@ -10307,13 +10345,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1007
+          "line": 1034
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d96020f8c0b1",
@@ -10371,13 +10409,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1901
+          "line": 1928
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e2d8c37b9bc6",
@@ -10386,13 +10424,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 832
+          "line": 859
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "923dd4cac507",
@@ -10401,13 +10439,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3520
+          "line": 3547
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "1182a7e030eb",
@@ -10416,13 +10454,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2787
+          "line": 2814
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b7b4c93267cd",
@@ -10431,13 +10469,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2224
+          "line": 2251
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5718b7941ddb",
@@ -10465,13 +10503,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2404
+          "line": 2431
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ea5bc154eb7c",
@@ -10537,13 +10575,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1670
+          "line": 1697
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "275e875427aa",
@@ -10571,13 +10609,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 575
+          "line": 602
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "75f88baad4db",
@@ -10586,13 +10624,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1361
+          "line": 1388
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "f982b7afca7c",
@@ -10601,13 +10639,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 24
+          "line": 51
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "9f4ecbdabaed",
@@ -10616,13 +10654,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 370
+          "line": 397
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "0cc359b4b49c",
@@ -10650,13 +10688,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1872
+          "line": 1899
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "be3e605adaaa",
@@ -10665,13 +10703,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1092
+          "line": 1119
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "1ff256f54843",
@@ -10680,13 +10718,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1121
+          "line": 1148
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ba84da828816",
@@ -10695,13 +10733,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1782
+          "line": 1809
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "611a71af643e",
@@ -10710,13 +10748,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 430
+          "line": 457
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "64359fd5bb90",
@@ -10763,13 +10801,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3002
+          "line": 3029
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "38d49d1f5fa3",
@@ -10797,13 +10835,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 689
+          "line": 716
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "5dd80c6de697",
@@ -10812,13 +10850,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1589
+          "line": 1616
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "e76cc4a79a86",
@@ -10827,13 +10865,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 143
+          "line": 170
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "01f412e77b78",
@@ -10842,13 +10880,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2818
+          "line": 2845
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6f29ac2d78de",
@@ -10857,13 +10895,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1388
+          "line": 1415
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "8ee63bfd8f0c",
@@ -10872,13 +10910,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3547
+          "line": 3574
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "2c47f7c906bd",
@@ -10887,13 +10925,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2758
+          "line": 2785
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "be41b3b6ea02",
@@ -10902,13 +10940,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3350
+          "line": 3377
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "0b3cfd337d32",
@@ -10932,13 +10970,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1753
+          "line": 1780
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "38c60ccdb11a",
@@ -10947,13 +10985,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2942
+          "line": 2969
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "42feb59ba5cc",
@@ -10962,13 +11000,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1417
+          "line": 1444
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "2cdc033afc85",
@@ -10977,13 +11015,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 3203
+          "line": 3230
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "c918adb66dc2",
@@ -10992,13 +11030,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1697
+          "line": 1724
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "87a0b521f3d1",
@@ -11007,13 +11045,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 114
+          "line": 141
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ace6fc4a478d",
@@ -11022,13 +11060,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 602
+          "line": 629
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "d58ca34f128f",
@@ -11037,13 +11075,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2375
+          "line": 2402
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "89627600ea0d",
@@ -11052,33 +11090,18 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2019
+          "line": 2046
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "afb9a04956c7",
       "kind": "video",
       "target": "https://www.youtube.com/watch?v=ySJIMgV2Xew",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1616
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "65ae7b72ace5",
-      "kind": "video",
-      "target": "https://www.youtube.com/watch?v=yUr8QyTCph8",
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
@@ -11088,7 +11111,22 @@
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "65ae7b72ace5",
+      "kind": "video",
+      "target": "https://www.youtube.com/watch?v=yUr8QyTCph8",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 1670
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "6bc31a2cbf3b",
@@ -11116,48 +11154,18 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2077
+          "line": 2104
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "3c885f2e0056",
       "kind": "video",
       "target": "https://www.youtube.com/watch?v=zlQ2jTc1Nec",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 716
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "57e9dbbfaf54",
-      "kind": "video",
-      "target": "https://www.youtube.com/watch?v=zpb-L9T_lRw",
-      "references": [
-        {
-          "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2613
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
-    },
-    {
-      "id": "f404f30973a1",
-      "kind": "video",
-      "target": "https://www.youtube.com/watch?v=zyRlcZzhSfM",
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
@@ -11167,7 +11175,37 @@
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "57e9dbbfaf54",
+      "kind": "video",
+      "target": "https://www.youtube.com/watch?v=zpb-L9T_lRw",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 2640
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
+    },
+    {
+      "id": "f404f30973a1",
+      "kind": "video",
+      "target": "https://www.youtube.com/watch?v=zyRlcZzhSfM",
+      "references": [
+        {
+          "file": "app/data/interviews/autoCandidates.ts",
+          "line": 770
+        }
+      ],
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "ce97304e64a5",
@@ -11176,13 +11214,13 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 864
+          "line": 891
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "b30fe9d4c88f",
@@ -11191,21 +11229,21 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1646
+          "line": 1673
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1843
+          "line": 1870
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2945
+          "line": 2972
         }
       ],
       "status": "warning",
       "httpStatus": null,
       "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     },
     {
       "id": "dffed52b3c1c",
@@ -11214,21 +11252,21 @@
       "references": [
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1619
+          "line": 1646
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 1756
+          "line": 1783
         },
         {
           "file": "app/data/interviews/autoCandidates.ts",
-          "line": 2138
+          "line": 2165
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-14T23:28:01.284Z"
     }
   ]
 }

@@ -41,7 +41,7 @@ export const autoInterviewCandidates: readonly InterviewSummary[] = [
     "transcriptSource": "unavailable",
     "discoveredAt": "2026-12-07",
     "contentBasis": "YouTubeの動画説明欄に基づく自動概要です。発言原文は未取得です。",
-    "title": "デイヴィッド・テナントとマーティン・フリーマンが『ザ・オフィス』、クリスマス劇、そしてスコットランド対イングランドをめぐって議論を交わす",
+    "title": "デイヴィッド・テナントとマーティン・フリーマンが、『ザ・オフィス』や『ナティヴィティ』、そしてスコットランド対イングランドの話題をめぐって議論を交わす",
     "titleEn": "David Tennant & Martin Freeman Argue Over The Office, Nativity & Scotland vs England",
     "year": "2026",
     "publishedDate": "2026-12-07",
@@ -51,7 +51,7 @@ export const autoInterviewCandidates: readonly InterviewSummary[] = [
     "externalUrl": "https://www.youtube.com/watch?v=sY0467QN47c",
     "thumbnailUrl": "https://i.ytimg.com/vi/sY0467QN47c/hqdefault.jpg",
     "duration": "Video · 9:59",
-    "description": "「国民的宝物を怒らせてしまったね」😂 英国の演技界のレジェンド、デイヴィッド・テナントとマーティン・フリーマンが『Agree to Disagree』で激突。テレビ史上最高のラブストーリーから、史上最高のクリスマス映画まで、あらゆるテーマについて議論を交わす。  『ドクター・フー』や『シャーロック』のスターたちは、英国版『ザ・オフィス』のティムとドーンが、ジムとパムよりも良いカップルかどうかを議論し、スコットランド人はイングランド人よりも楽しいかどうかを論じ合い、さらに、説得力のある偽の笑いの技術を極めようと試みる。",
+    "description": "「国民的宝物を怒らせてしまったね」😂 英国の伝説的俳優、デイヴィッド・テナントとマーティン・フリーマンが『Agree to Disagree』で激突。最高のテレビロマンスから史上最高のクリスマス映画まで、あらゆるテーマについて議論を交わす。  『ドクター・フー』や『シャーロック』のスターたちは、英国版『ザ・オフィス』のティムとドーンが、ジムとパムよりも良いカップルかどうかを議論し、スコットランド人はイングランド人よりも楽しいかどうかを論じ合い、さらに、説得力のある偽の笑いの技術を極めようと試みる。",
     "tagGroups": {
       "actors": [],
       "genres": [

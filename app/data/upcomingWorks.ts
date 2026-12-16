@@ -105,9 +105,9 @@ export const manualUpcomingWorks: UpcomingWork[] = [
         "summary": "TMDBでは、「ネバーエンディング・ピロー・フォート（仮題）」が制作予定として掲載されています。デイヴィッド・テナントの出演情報あり、公開・放送日は未定です。"
       }
     ],
+    "releaseDate": "2027-01-24",
     "updatedAt": "2026-12-16",
-    "lastCheckedAt": "2026-12-16",
-    "releaseDate": "2027-01-24"
+    "lastCheckedAt": "2026-12-16"
   },
   {
     "key": "tmdb-movie-850538",

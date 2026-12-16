@@ -105,8 +105,9 @@ export const manualUpcomingWorks: UpcomingWork[] = [
         "summary": "TMDBでは、「ネバーエンディング・ピロー・フォート（仮題）」が制作予定として掲載されています。デイヴィッド・テナントの出演情報あり、公開・放送日は未定です。"
       }
     ],
-    "updatedAt": "2026-07-17",
-    "lastCheckedAt": "2026-07-17"
+    "updatedAt": "2026-12-16",
+    "lastCheckedAt": "2026-12-16",
+    "releaseDate": "2027-01-24"
   },
   {
     "key": "tmdb-movie-850538",
@@ -438,34 +439,6 @@ export const manualUpcomingWorks: UpcomingWork[] = [
     "reviewReason": "TVmazeの1取得元のみで、公式発表または別の独立した取得元による裏付けを確認できていないため。",
     "updatedAt": "2026-07-17",
     "lastCheckedAt": "2026-07-17"
-  },
-  {
-    "key": "official-only-murders-season-6",
-    "kind": "work",
-    "mediaType": "tv",
-    "title": "マーダーズ・イン・ビルディング シーズン6",
-    "originalTitle": "Only Murders in the Building",
-    "overview": "ニューヨークの高級アパートを舞台にしたミステリー・コメディの第6シーズン。デイヴィッド・テナントの出演が発表され、制作が進められています。",
-    "status": "filming",
-    "source": "Deadline",
-    "sourceUrl": "https://deadline.com/2026/06/only-murders-in-the-building-david-tennant-nicola-coughlan-1236955027/",
-    "confirmed": true,
-    "sources": [
-      {
-        "name": "Deadline",
-        "url": "https://deadline.com/2026/06/only-murders-in-the-building-david-tennant-nicola-coughlan-1236955027/",
-        "publishedDate": "2026-11-15"
-      },
-      {
-        "name": "ScreenRant TV News",
-        "url": "https://screenrant.com/only-murders-in-the-building-season-6-david-tennant-cameo-explained/",
-        "publishedDate": "2026-11-15",
-        "summary": "ScreenRant TV Newsでは、「マーダーズ・イン・ビルディング シーズン6」が制作中・撮影中の作品として掲載されています。デイヴィッド・テナントの出演情報あり、公開・放送日は未定です。"
-      }
-    ],
-    "publishedDate": "2026-11-15",
-    "updatedAt": "2026-11-16",
-    "lastCheckedAt": "2026-11-16"
   },
   {
     "key": "official-four-seasons-season-3",

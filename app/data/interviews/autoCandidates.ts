@@ -41,7 +41,7 @@ export const autoInterviewCandidates: readonly InterviewSummary[] = [
     "transcriptSource": "unavailable",
     "discoveredAt": "2026-12-07",
     "contentBasis": "YouTubeの動画説明欄に基づく自動概要です。発言原文は未取得です。",
-    "title": "デイヴィッド・テナントとマーティン・フリーマンが、『ザ・オフィス』や『ナティヴィティ』、そしてスコットランド対イングランドの話題をめぐって議論を交わす",
+    "title": "デイヴィッド・テナントとマーティン・フリーマンが『ザ・オフィス』、クリスマス劇、そしてスコットランド対イングランドをめぐって議論を交わす",
     "titleEn": "David Tennant & Martin Freeman Argue Over The Office, Nativity & Scotland vs England",
     "year": "2026",
     "publishedDate": "2026-12-07",

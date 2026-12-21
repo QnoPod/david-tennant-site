@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T23:28:01.284Z",
+  "updatedAt": "2026-12-21T13:32:35.071Z",
   "mode": "full",
   "summary": {
-    "total": 681,
-    "ok": 607,
+    "total": 679,
+    "ok": 610,
     "broken": 2,
-    "warning": 72,
+    "warning": 67,
     "unchecked": 0
   },
   "items": [
@@ -3068,10 +3068,10 @@
           "line": 265
         }
       ],
-      "status": "warning",
-      "httpStatus": null,
-      "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "33568f8bc6d9",
@@ -3083,10 +3083,10 @@
           "line": 26
         }
       ],
-      "status": "warning",
-      "httpStatus": null,
-      "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "77df3bc1152b",
@@ -3098,10 +3098,10 @@
           "line": 11
         }
       ],
-      "status": "warning",
-      "httpStatus": null,
-      "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "808b0c035766",
@@ -3113,10 +3113,10 @@
           "line": 41
         }
       ],
-      "status": "warning",
-      "httpStatus": null,
-      "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "c78d2f5ca61e",
@@ -3128,10 +3128,10 @@
           "line": 56
         }
       ],
-      "status": "warning",
-      "httpStatus": null,
-      "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "5da0bf731d46",
@@ -3151,10 +3151,10 @@
           "line": 42
         }
       ],
-      "status": "warning",
-      "httpStatus": null,
-      "message": "自動確認できませんでした：fetch failed",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "dcb71cc92713",
@@ -3253,25 +3253,6 @@
       "checkedAt": "2026-11-30T17:26:51.741Z"
     },
     {
-      "id": "965506fcfad1",
-      "kind": "link",
-      "target": "https://deadline.com/2026/06/only-murders-in-the-building-david-tennant-nicola-coughlan-1236955027/",
-      "references": [
-        {
-          "file": "app/data/upcomingWorks.ts",
-          "line": 451
-        },
-        {
-          "file": "app/data/upcomingWorks.ts",
-          "line": 456
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
-    },
-    {
       "id": "40778695e0c8",
       "kind": "link",
       "target": "https://deadline.com/2026/07/sharon-maguire-directs-colin-firth-julianne-moore-joy-of-sex-1237001551/",
@@ -3297,17 +3278,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 165
+          "line": 166
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 170
+          "line": 171
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "5b7a9db4bb34",
@@ -6076,10 +6057,10 @@
           "line": 3348
         }
       ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "warning",
+      "httpStatus": 429,
+      "message": "アクセス制限により自動確認できません。ブラウザで確認してください。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "5b67f708e6f3",
@@ -6106,10 +6087,10 @@
           "line": 599
         }
       ],
-      "status": "ok",
-      "httpStatus": 206,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "warning",
+      "httpStatus": 503,
+      "message": "https://officiallondontheatre.com/news/qa-david-tennant-388201/ はHTTP 503を返しました。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "3394c0e71861",
@@ -6148,17 +6129,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 296
+          "line": 297
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 301
+          "line": 302
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "4cba24be62c3",
@@ -6206,38 +6187,23 @@
       "checkedAt": "2026-11-30T17:26:51.741Z"
     },
     {
-      "id": "2dfd07adc580",
-      "kind": "link",
-      "target": "https://screenrant.com/only-murders-in-the-building-season-6-david-tennant-cameo-explained/",
-      "references": [
-        {
-          "file": "app/data/upcomingWorks.ts",
-          "line": 461
-        }
-      ],
-      "status": "ok",
-      "httpStatus": 200,
-      "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
-    },
-    {
       "id": "f88b3b059b46",
       "kind": "link",
       "target": "https://screenrant.com/rivals-season-2-part-2-trailer-david-tennant/",
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 362
+          "line": 363
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 367
+          "line": 368
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "e7df4bf0fbe7",
@@ -6246,17 +6212,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 385
+          "line": 386
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 390
+          "line": 391
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "fe3a55694e10",
@@ -6394,17 +6360,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 340
+          "line": 341
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 345
+          "line": 346
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "6b0d91c6215d",
@@ -6511,9 +6477,9 @@
         }
       ],
       "status": "ok",
-      "httpStatus": 202,
+      "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-07T17:33:32.750Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "8e97e692143d",
@@ -6959,17 +6925,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 187
+          "line": 188
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 192
+          "line": 193
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "0ec9e46f5c51",
@@ -6978,17 +6944,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 275
+          "line": 276
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 280
+          "line": 281
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "269d4b11f5da",
@@ -7198,10 +7164,10 @@
           "line": 605
         }
       ],
-      "status": "warning",
-      "httpStatus": 429,
-      "message": "アクセス制限により自動確認できません。ブラウザで確認してください。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "status": "ok",
+      "httpStatus": 200,
+      "message": "正常に応答しました。",
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "42a97b34fea0",
@@ -7285,17 +7251,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 480
+          "line": 453
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 485
+          "line": 458
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "9439224d072b",
@@ -8345,17 +8311,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 121
+          "line": 122
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 126
+          "line": 127
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "d8e6672c9295",
@@ -8533,17 +8499,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 430
+          "line": 431
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 435
+          "line": 436
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "f05cc958d3c3",
@@ -8597,17 +8563,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 318
+          "line": 319
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 323
+          "line": 324
         }
       ],
       "status": "warning",
       "httpStatus": 401,
       "message": "アクセス制限により自動確認できません。ブラウザで確認してください。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "69af362cbeef",
@@ -8940,17 +8906,17 @@
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 229
+          "line": 230
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 234
+          "line": 235
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "88300b80720e",
@@ -8963,17 +8929,17 @@
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 207
+          "line": 208
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 212
+          "line": 213
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "965ad7959cae",
@@ -9509,17 +9475,17 @@
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 251
+          "line": 252
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 256
+          "line": 257
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "ee3c8e620385",
@@ -9551,17 +9517,17 @@
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 407
+          "line": 408
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 412
+          "line": 413
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-12-14T23:28:01.284Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "65310f43a7c3",
@@ -10669,17 +10635,17 @@
       "references": [
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 142
+          "line": 143
         },
         {
           "file": "app/data/upcomingWorks.ts",
-          "line": 147
+          "line": 148
         }
       ],
       "status": "ok",
       "httpStatus": 200,
       "message": "正常に応答しました。",
-      "checkedAt": "2026-11-30T17:26:51.741Z"
+      "checkedAt": "2026-12-21T13:32:35.071Z"
     },
     {
       "id": "19b9016e57a1",

@@ -7,6 +7,33 @@ import type { InterviewSummary } from "./types";
  */
 export const autoInterviewCandidates: readonly InterviewSummary[] = [
   {
+    "slug": "onlymurdersinlondon-david-tennant-on-working-w-tina-fey-and-the-four-sea-exrxpdhmpx",
+    "isPublished": false,
+    "reviewStatus": "pending",
+    "contentStatus": "review-needed",
+    "transcriptSource": "unavailable",
+    "discoveredAt": "2026-12-23",
+    "contentBasis": "YouTubeの動画説明欄に基づく自動概要です。発言原文は未取得です。",
+    "title": "#OnlyMurdersInLondon デイヴィッド・テナントが語る、ティナ・フェイとの共演と『ザ・フォー・シーズンズ』について",
+    "titleEn": "#OnlyMurdersInLondon David Tennant on working w/ Tina Fey and The Four Seasons",
+    "year": "2026",
+    "publishedDate": "2026-12-22",
+    "source": "TV Insider",
+    "mediaType": "video",
+    "videoId": "eXRxpdHmPXQ",
+    "externalUrl": "https://www.youtube.com/watch?v=eXRxpdHmPXQ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/eXRxpdHmPXQ/hqdefault.jpg",
+    "duration": "Video · 0:33",
+    "description": "その他のニュースについては、TV Insiderをご覧ください：http://www.tvinsider.com フォローはこちら：Facebook：http://www.",
+    "tagGroups": {
+      "actors": [],
+      "genres": [],
+      "sources": [
+        "TV Insider"
+      ]
+    }
+  },
+  {
     "slug": "david-tennant-s-hilarious-false-teeth-had-everyone-talking-on-only-murde-64wdzepcvs",
     "isPublished": false,
     "reviewStatus": "pending",

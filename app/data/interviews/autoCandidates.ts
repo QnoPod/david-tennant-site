@@ -34,6 +34,37 @@ export const autoInterviewCandidates: readonly InterviewSummary[] = [
     }
   },
   {
+    "slug": "david-tennant-and-catherine-tate-film-their-first-scenes-together-doctor-iogn1nbm9f",
+    "isPublished": false,
+    "reviewStatus": "pending",
+    "contentStatus": "review-needed",
+    "transcriptSource": "unavailable",
+    "discoveredAt": "2026-12-25",
+    "contentBasis": "YouTubeの動画説明欄に基づく自動概要です。発言原文は未取得です。",
+    "title": "デイヴィッド・テナントとキャサリン・テイト、初の共演シーンを撮影 | 『ドクター・フー：コンフィデンシャル』",
+    "titleEn": "David Tennant and Catherine Tate Film Their First Scenes Together | Doctor Who: Confidential",
+    "year": "2026",
+    "publishedDate": "2026-12-20",
+    "source": "Doctor Who",
+    "mediaType": "video",
+    "videoId": "Iogn1NbM9fY",
+    "externalUrl": "https://www.youtube.com/watch?v=Iogn1NbM9fY",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Iogn1NbM9fY/hqdefault.jpg",
+    "duration": "Video · 3:44",
+    "description": "2006年7月、ロンドンの屋上で、デイヴィッド・テナントとキャサリン・テイトが、第10代ドクターとドナ・ノーブル役として初めてのシーンを撮影しています。  『ドクター・フー』の独占動画をさらにご覧になりたい方は、チャンネル登録をお願いします：https://bbc.in/SubscribeToDoctorWho 『ドクター・フー』の限定グッズの全ラインナップはこちらでご覧ください：https://bbc.",
+    "tagGroups": {
+      "actors": [
+        "Catherine Tate"
+      ],
+      "genres": [
+        "Doctor Who"
+      ],
+      "sources": [
+        "Doctor Who"
+      ]
+    }
+  },
+  {
     "slug": "david-tennant-s-hilarious-false-teeth-had-everyone-talking-on-only-murde-64wdzepcvs",
     "isPublished": false,
     "reviewStatus": "pending",

@@ -51,7 +51,7 @@ export const autoInterviewCandidates: readonly InterviewSummary[] = [
     "externalUrl": "https://www.youtube.com/watch?v=Iogn1NbM9fY",
     "thumbnailUrl": "https://i.ytimg.com/vi/Iogn1NbM9fY/hqdefault.jpg",
     "duration": "Video · 3:44",
-    "description": "2006年7月、ロンドンの屋上で、デイヴィッド・テナントとキャサリン・テイトが、第10代ドクターとドナ・ノーブル役として初めてのシーンを撮影しています。  『ドクター・フー』の独占動画をさらにご覧になりたい方は、チャンネル登録をお願いします：https://bbc.in/SubscribeToDoctorWho 『ドクター・フー』の独占グッズの全ラインナップはこちらでご覧ください：https://bbc.",
+    "description": "2006年7月、ロンドンの屋上で、デイヴィッド・テナントとキャサリン・テイトが、第10代ドクターとドナ・ノーブルとして初めてのシーンを撮影しています。  『ドクター・フー』の独占動画をさらにご覧になりたい方は、チャンネル登録をお願いします：https://bbc.in/SubscribeToDoctorWho 『ドクター・フー』の独占グッズの全ラインナップはこちらでご覧ください：https://bbc.",
     "tagGroups": {
       "actors": [
         "Catherine Tate"
